@@ -1,0 +1,61 @@
+{
+    "ml_olympiad": {
+        "name": "XGBoost",
+        "features": [
+            "id",
+            "age",
+            "height(cm)",
+            "weight(kg)",
+            "waist(cm)",
+            "eyesight(left)",
+            "eyesight(right)",
+            "hearing(left)",
+            "hearing(right)",
+            "systolic",
+            "relaxation",
+            "fasting blood sugar",
+            "Cholesterol",
+            "triglyceride",
+            "HDL",
+            "LDL",
+            "hemoglobin",
+            "Urine protein",
+            "serum creatinine",
+            "AST",
+            "ALT",
+            "Gtp",
+            "dental caries"
+        ],
+        "accuracy": 0.7762254228640948,
+        "model_path": "models/ml_olympiad_XGBoost.pkl"
+    },
+    "archive": {
+        "name": "XGBoost",
+        "features": [
+            "age",
+            "height(cm)",
+            "weight(kg)",
+            "waist(cm)",
+            "eyesight(left)",
+            "eyesight(right)",
+            "hearing(left)",
+            "hearing(right)",
+            "systolic",
+            "relaxation",
+            "fasting blood sugar",
+            "Cholesterol",
+            "triglyceride",
+            "HDL",
+            "LDL",
+            "hemoglobin",
+            "Urine protein",
+            "serum creatinine",
+            "AST",
+            "ALT",
+            "Gtp",
+            "dental caries"
+        ],
+        "accuracy": 0.7550496954151972,
+        "model_path": "models/archive_XGBoost.pkl"
+    }
+}

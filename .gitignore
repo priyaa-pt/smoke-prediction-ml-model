@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environments & Secrets
+.venv/
+venv/
+env/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data & Saved Models
+data/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
